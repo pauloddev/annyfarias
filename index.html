@@ -1,0 +1,143 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Anny Farias · Nails Designer</title><meta name="claude:search" content="Linkpage de Anny Farias, nails designer, com vídeos e fotos de unhas em carrossel e galeria, e um formulário de agendamento pelo WhatsApp."><link rel="artifact-thumbnail" href="og.jpg"><meta name="description" content="Alongamento e postiças. Realce sua autoestima com unhas perfeitas."><meta name="theme-color" content="#fbf5f2">
+<meta property="og:type" content="website"><meta property="og:title" content="Anny Farias · Nails Designer"><meta property="og:description" content="Alongamento e postiças. Realce sua autoestima com unhas perfeitas."><meta property="og:url" content="https://annyfarias.vercel.app/"><meta property="og:image" content="https://annyfarias.vercel.app/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo.png"><style>@font-face{font-family:PF;font-style:normal;font-weight:500;font-display:swap;src:url(assets/playfair-display-latin-500-normal.woff2) format("woff2")}@font-face{font-family:PF;font-style:italic;font-weight:500;font-display:swap;src:url(assets/playfair-display-latin-500-italic.woff2) format("woff2")}@font-face{font-family:MR;font-style:normal;font-weight:400;font-display:swap;src:url(assets/manrope-latin-400-normal.woff2) format("woff2")}@font-face{font-family:MR;font-style:normal;font-weight:600;font-display:swap;src:url(assets/manrope-latin-600-normal.woff2) format("woff2")}@font-face{font-family:MR;font-style:normal;font-weight:800;font-display:swap;src:url(assets/manrope-latin-800-normal.woff2) format("woff2")}
+:root{--cream:#fbf5f2;--satin:#f4e6e0;--ink:#3a1f1d;--soft:#6f4a45;--rose:#b5655a;--deep:#8f4438;--peach:#dba98f;--line:#e5cbc0;--out:cubic-bezier(.23,1,.32,1);--io:cubic-bezier(.77,0,.175,1);--pad:24px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--cream);color:var(--ink);font:400 16px/1.6 MR,system-ui,sans-serif;overflow-x:hidden}
+img,video{display:block;max-width:100%}button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;-webkit-tap-highlight-color:transparent}a{color:inherit}
+:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding-inline:max(var(--pad),env(safe-area-inset-left))}
+h1,h2,blockquote{font-family:PF,serif;font-weight:500;text-wrap:balance}em{color:var(--deep)}
+h2{font-size:clamp(30px,8.4vw,44px);line-height:1.12;text-align:center}
+.sub{text-align:center;color:var(--soft);max-width:34ch;margin:10px auto 0}
+section{padding-block:64px}
+.hero{padding-block:max(20px,env(safe-area-inset-top)) 56px;text-align:center}
+.logo{width:min(230px,62%);margin:0 auto 8px;height:auto}
+.foto{max-width:400px;width:100%;margin:6px auto 0;aspect-ratio:3/4;border-radius:24px;overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover}
+h1{font-size:clamp(34px,9.4vw,54px);line-height:1.08;margin-top:22px}h1 em{display:block}
+.lead{color:var(--soft);margin:14px auto 24px;max-width:32ch}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;padding:12px 20px;border-radius:999px;background:linear-gradient(135deg,#a9554a,#83392f);color:#fff;font-weight:800;text-decoration:none;text-align:center;box-shadow:0 10px 24px -12px #8f4438aa;transition:transform 160ms var(--out)}
+.cta:active,.soc a:active,.arrow:active,.ph:active{transform:scale(.97)}
+.soc{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.soc a{border:1px solid var(--line);border-radius:999px;min-height:46px;display:grid;place-items:center;text-decoration:none;font-weight:600;font-size:14px;transition:transform 160ms var(--out),background-color 200ms ease}
+.band{overflow:hidden;background:var(--satin);border-radius:40px 40px 0 0}.band+.plain{background:var(--cream);border-radius:40px 40px 0 0;margin-top:-40px}.band{padding-bottom:104px}
+.stage{position:relative;--w:min(66vw,300px);height:calc(var(--w)*4/3);margin-top:30px;touch-action:pan-y;user-select:none}
+.slide{position:absolute;top:0;left:50%;width:var(--w);height:100%;margin-left:calc(var(--w)/-2);border-radius:24px;overflow:hidden;background:#e9d8d1;cursor:pointer;opacity:0;transform:translateX(0) scale(.7);filter:blur(5px);transition:transform 480ms var(--io),opacity 480ms var(--out),filter 480ms var(--out)}
+.slide video{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.slide[data-pos="0"]{opacity:1;transform:none;filter:none;z-index:3;box-shadow:0 24px 40px -24px #3a1f1d99;cursor:default}
+.slide[data-pos="-1"]{opacity:.85;transform:translateX(-74%) scale(.82);z-index:2}.slide[data-pos="1"]{opacity:.85;transform:translateX(74%) scale(.82);z-index:2}
+.slide[data-pos="-2"]{transform:translateX(-120%) scale(.7)}.slide[data-pos="2"],.slide[data-pos="3"]{transform:translateX(120%) scale(.7)}
+.nav{display:flex;justify-content:center;align-items:center;gap:22px;margin-top:22px}
+.arrow{width:50px;height:50px;border-radius:50%;border:1px solid var(--rose);display:grid;place-items:center;background:var(--cream);transition:transform 160ms var(--out)}
+.arrow svg{width:20px;height:20px;fill:none;stroke:var(--deep);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dots{display:flex;gap:7px;min-width:80px;justify-content:center}.dots i{width:7px;height:7px;border-radius:50%;background:var(--rose);opacity:.3;transition:opacity 200ms ease,transform 200ms var(--out)}.dots i.on{opacity:1;transform:scale(1.45)}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.ph{display:block;aspect-ratio:3/4;border-radius:18px;overflow:hidden;transition:transform 160ms var(--out)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 500ms var(--out)}
+.quote{display:grid;gap:28px;text-align:center}
+.quote img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:24px}
+blockquote{font-style:italic;font-size:clamp(24px,6.6vw,32px);line-height:1.35}
+.sign{margin-top:14px;font-weight:600;color:var(--deep)}
+form{max-width:420px;margin:24px auto 0;display:grid;gap:12px}
+.menu{background:#fffaf8;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 18px 36px -28px #3a1f1d88}.it+.it{border-top:1px solid var(--line)}
+.hd{width:100%;min-height:54px;display:flex;align-items:center;gap:12px;padding:0 18px;text-align:left}.hd span{font-weight:800;font-size:14px}
+.hd small{margin-left:auto;font-size:13px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:color 200ms ease}.hd small.ok{color:var(--deep);font-weight:800}
+.hd i{flex:none;width:8px;height:8px;border-right:2px solid var(--deep);border-bottom:2px solid var(--deep);transform:translateY(-2px) rotate(45deg);transition:transform 220ms var(--out)}.hd[aria-expanded=true] i{transform:translateY(2px) rotate(225deg)}
+.bd{display:grid;grid-template-rows:0fr;transition:grid-template-rows 260ms var(--out)}.bd>div{overflow:hidden;min-height:0}.it.open .bd{grid-template-rows:1fr}
+.in{padding:4px 14px 16px;opacity:0;transform:translateY(-6px);transition:opacity 200ms var(--out),transform 260ms var(--out)}.it.open .in{opacity:1;transform:none}.campos{display:grid;gap:8px}
+fieldset{border:0}legend,.lb{font-weight:800;font-size:14px;margin-bottom:8px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}.chip input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.chip span{display:block;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--cream);font-weight:600;font-size:14px;pointer-events:none;transition:background-color 180ms ease,color 180ms ease,transform 160ms var(--out)}
+.chip input:checked+span{background:var(--deep);border-color:var(--deep);color:#fff}.chip input:active+span{transform:scale(.96)}.chip input:focus-visible+span{outline:2px solid var(--deep);outline-offset:3px}
+input[type=text],input[type=tel]{width:100%;min-height:52px;border-radius:16px;border:1px solid var(--line);background:var(--cream);padding:0 16px;font:inherit;font-size:16px;color:var(--ink)}
+.note{text-align:center;font-size:14px;color:var(--soft);margin-top:-8px}
+footer{text-align:center;padding:36px var(--pad) calc(36px + env(safe-area-inset-bottom));font-size:14px;color:var(--soft)}
+footer b a{color:#b84e00;text-decoration:none;display:inline-block;padding:8px 0}
+dialog{border:0;padding:16px;background:transparent;margin:auto;max-width:min(92vw,560px);max-height:100dvh;opacity:0;transform:scale(.96);transition:opacity 220ms var(--out),transform 220ms var(--out),overlay 220ms allow-discrete,display 220ms allow-discrete}
+dialog[open]{opacity:1;transform:none}@starting-style{dialog[open]{opacity:0;transform:scale(.96)}}
+dialog::backdrop{background:#2a1412e6}dialog img{width:100%;max-height:76dvh;object-fit:contain;border-radius:18px}
+dialog button{display:block;margin:14px auto 0;color:#fff;border:1px solid #fff6;border-radius:999px;padding:10px 28px;font-weight:600}
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity 600ms var(--out) var(--d,0ms),transform 600ms var(--out) var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+.js .ph.rv{clip-path:inset(0 0 18% 0 round 18px);transition:opacity 600ms var(--out) var(--d),transform 160ms var(--out),clip-path 700ms var(--out) var(--d)}
+.js .ph.rv.in{clip-path:inset(0 round 18px)}
+.hero .e{animation:up 640ms var(--out) both;animation-delay:var(--d)}@keyframes up{from{opacity:0;transform:translateY(12px)}}
+@media(hover:hover) and (pointer:fine){.ph:hover img{transform:scale(1.04)}.soc a:hover{background:var(--satin)}}
+@media(min-width:820px){
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"o l" "o t";column-gap:48px;align-items:center}.logo{grid-area:l}.txt{grid-area:t}.foto{grid-area:o;align-self:stretch;aspect-ratio:auto;max-width:none;margin:0;position:relative}.foto img{position:absolute;inset:0}
+.stage{--w:300px}.gal{grid-template-columns:repeat(4,1fr)}
+.quote{grid-template-columns:minmax(0,340px) 1fr;gap:56px;align-items:center}}
+.cta,.soc a,.arrow,.chip span,dialog button{position:relative;overflow:hidden}
+.cta::after,.soc a::after,.arrow::after,.hd::after,.chip span::after,dialog button::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 30%,#dba98f55 50%,transparent 70%);transform:translateX(-101%);animation:brilho 4.5s var(--io) infinite}
+.cta::after{background:linear-gradient(105deg,transparent 30%,#ffffff40 50%,transparent 70%)}.hd{position:relative;overflow:hidden}
+.soc a:nth-child(2)::after{animation-delay:.2s}.soc a:nth-child(3)::after{animation-delay:.4s}.arrow::after{animation-delay:1s}
+@keyframes brilho{0%{transform:translateX(-101%)}35%,100%{transform:translateX(101%)}}
+.cta,.soc a,.arrow,.chip span,.hd,dialog button{transition:background-color 220ms ease,background-position 320ms ease,color 220ms ease,border-color 220ms ease,transform 160ms var(--out)}
+.cta{background:linear-gradient(120deg,#a9554a,#83392f 50%,#5c2620);background-size:200% 100%}
+.arrow svg{transition:stroke 220ms ease}
+@media(hover:hover) and (pointer:fine){
+.cta:hover{background-position:100% 0}
+.soc a:hover,.arrow:hover{background:var(--deep);border-color:var(--deep);color:#fff}.arrow:hover svg{stroke:#fff}
+.chip input:not(:checked):hover+span{background:var(--satin);border-color:var(--rose);color:var(--deep)}.chip input:checked:hover+span{background:#5c2620}
+.hd:hover{background:var(--satin)}dialog button:hover{background:#fff;color:var(--ink)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .e{animation:none}*::after{animation:none!important}.js .rv,.js .ph.rv{opacity:1;transform:none;clip-path:none}.slide{transition:opacity 200ms ease}}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<img class="logo e" style="--d:0ms" src="assets/logo.png" alt="Anny Farias Nails Designer" width="760" height="682">
+<div class="foto e" style="--d:80ms"><img src="assets/anny1.jpg" alt="Anny Farias segurando a lixadeira de unhas" fetchpriority="high"></div>
+<div class="txt"><h1 class="e" style="--d:160ms">Unhas perfeitas <em>realçam sua autoestima</em></h1>
+<p class="lead e" style="--d:220ms">Especialista em alongamento e postiças.</p>
+<div class="e" style="--d:280ms"><a class="cta" href="#agendar">Quero agendar minhas unhas</a>
+<div class="soc"><a href="https://wa.me/5584999476566?text=Ol%C3%A1%2C%20Anny%2C%20vim%20pela%20sua%20linkpage%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">WhatsApp</a><a href="https://www.instagram.com/anny_fariasnails/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@anny_fariasnails" target="_blank" rel="noopener">Threads</a></div></div></div>
+</div></header>
+<main>
+<section class="band" aria-label="Vídeos"><div class="wrap rv"><h2>Postiça <em>realista</em></h2><p class="sub">Veja em movimento o brilho, o formato e o acabamento.</p></div>
+<div class="stage rv"><div class="slide" data-i="1"><video muted playsinline preload="auto" poster="assets/v1.jpg" src="assets/v1.mp4" aria-label="Vídeo 1 de trabalhos da Anny"></video></div><div class="slide" data-i="2"><video muted playsinline preload="auto" poster="assets/v2.jpg" src="assets/v2.mp4" aria-label="Vídeo 2 de trabalhos da Anny"></video></div><div class="slide" data-i="3"><video muted playsinline preload="auto" poster="assets/v3.jpg" src="assets/v3.mp4" aria-label="Vídeo 3 de trabalhos da Anny"></video></div><div class="slide" data-i="4"><video muted playsinline preload="auto" poster="assets/v4.jpg" src="assets/v4.mp4" aria-label="Vídeo 4 de trabalhos da Anny"></video></div><div class="slide" data-i="5"><video muted playsinline preload="auto" poster="assets/v5.jpg" src="assets/v5.mp4" aria-label="Vídeo 5 de trabalhos da Anny"></video></div><div class="slide" data-i="6"><video muted playsinline preload="auto" poster="assets/v6.jpg" src="assets/v6.mp4" aria-label="Vídeo 6 de trabalhos da Anny"></video></div></div>
+<div class="nav"><button type="button" class="arrow prev" aria-label="Vídeo anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="dots" aria-hidden="true"></div><button type="button" class="arrow next" aria-label="Próximo vídeo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></section>
+<section class="plain"><div class="wrap"><div class="rv"><h2>Do clássico <em>à arte</em></h2><p class="sub">Francesinha, pedraria, dourado e cor. Toque para ver de perto.</p></div><div class="gal"><button type="button" class="ph rv" style="--d:0ms" aria-label="Ampliar: Francesinha com filete dourado, flores e pérolas"><img src="assets/f1.jpg" alt="Francesinha com filete dourado, flores e pérolas" width="900" height="1200" loading="lazy"></button><button type="button" class="ph rv" style="--d:60ms" aria-label="Ampliar: Stiletto com linhas pretas e glitter"><img src="assets/f2.jpg" alt="Stiletto com linhas pretas e glitter" width="900" height="1200" loading="lazy"></button><button type="button" class="ph rv" style="--d:0ms" aria-label="Ampliar: Francesinha com estrelas douradas"><img src="assets/f3.jpg" alt="Francesinha com estrelas douradas" width="900" height="1200" loading="lazy"></button><button type="button" class="ph rv" style="--d:60ms" aria-label="Ampliar: Francesinha com flores lilás"><img src="assets/f4.jpg" alt="Francesinha com flores lilás" width="900" height="1200" loading="lazy"></button><button type="button" class="ph rv" style="--d:0ms" aria-label="Ampliar: Azul com folhas de ouro e flores"><img src="assets/f5.jpg" alt="Azul com folhas de ouro e flores" width="900" height="1200" loading="lazy"></button><button type="button" class="ph rv" style="--d:60ms" aria-label="Ampliar: Azul royal com dourado e pedraria"><img src="assets/f6.jpg" alt="Azul royal com dourado e pedraria" width="900" height="1200" loading="lazy"></button><button type="button" class="ph rv" style="--d:0ms" aria-label="Ampliar: Tons de âmbar com detalhes dourados"><img src="assets/f7.jpg" alt="Tons de âmbar com detalhes dourados" width="900" height="1200" loading="lazy"></button><button type="button" class="ph rv" style="--d:60ms" aria-label="Ampliar: Laços brancos com poá vinho"><img src="assets/f8.jpg" alt="Laços brancos com poá vinho" width="900" height="1200" loading="lazy"></button></div></div></section>
+<section class="band"><div class="wrap quote"><img class="rv" src="assets/anny2.jpg" alt="Anny Farias mostrando suas unhas prateadas" width="900" height="1200" loading="lazy"><div class="rv" style="--d:80ms"><blockquote>“Que as minhas mãos sirvam de instrumentos para elevar a autoestima de cada uma de vocês” 💖</blockquote><p class="sign">Anny Farias</p></div></div></section>
+<section class="plain" id="agendar"><div class="wrap"><div class="rv"><h2>Seu horário, <em>do seu jeito</em></h2><p class="sub">Toque para escolher. Nada é obrigatório.</p></div>
+<form class="rv" novalidate>
+<div class="menu"><div class="it"><button type="button" class="hd" aria-expanded="false"><span>Serviço</span><small>Escolher</small><i></i></button><div class="bd" inert><div><div class="in"><div class="chips"><label class="chip"><input type="checkbox" name="servico" value="Alongamento"><span>Alongamento</span></label><label class="chip"><input type="checkbox" name="servico" value="Postiças"><span>Postiças</span></label><label class="chip"><input type="checkbox" name="servico" value="Ainda não sei"><span>Ainda não sei</span></label></div></div></div></div></div><div class="it"><button type="button" class="hd" aria-expanded="false"><span>Estilo</span><small>Escolher</small><i></i></button><div class="bd" inert><div><div class="in"><div class="chips"><label class="chip"><input type="checkbox" name="estilo" value="Francesinha"><span>Francesinha</span></label><label class="chip"><input type="checkbox" name="estilo" value="Com pedraria"><span>Com pedraria</span></label><label class="chip"><input type="checkbox" name="estilo" value="Decorada"><span>Decorada</span></label><label class="chip"><input type="checkbox" name="estilo" value="Cor lisa"><span>Cor lisa</span></label><label class="chip"><input type="checkbox" name="estilo" value="Glitter"><span>Glitter</span></label><label class="chip"><input type="checkbox" name="estilo" value="Quero sugestão"><span>Quero sugestão</span></label></div></div></div></div></div><div class="it"><button type="button" class="hd" aria-expanded="false"><span>Seus dados</span><small>Escolher</small><i></i></button><div class="bd" inert><div><div class="in campos"><input type="text" name="nome" placeholder="Seu nome" aria-label="Seu nome" autocomplete="name"><input type="tel" name="contato" placeholder="Seu contato" aria-label="Seu contato" autocomplete="tel" inputmode="tel"></div></div></div></div></div>
+<a class="cta" id="send" href="https://wa.me/5584999476566" target="_blank" rel="noopener">Enviar pelo WhatsApp</a><p class="note">A mensagem abre pronta para você conferir.</p>
+</form></div></section>
+</main>
+<footer>Anny Farias · Nails Designer<br><b><a href="https://wa.me/5513996884284" target="_blank" rel="noopener">Página criada por Logotop Design</a></b></footer>
+<dialog aria-label="Foto ampliada"><img alt=""><button type="button">Fechar</button></dialog>
+<script>
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const stage=document.querySelector('.stage'),S=[...stage.children],n=S.length,dots=document.querySelector('.dots');
+let a=0,vis=false;S.forEach(()=>dots.append(document.createElement('i')));
+function play(){S.forEach((s,i)=>{const v=s.firstChild;v.muted=true;if(i===a&&vis){v.play().catch(()=>{})}else v.pause()})}
+function go(k){a=(k+n)%n;S.forEach((s,i)=>{let d=(i-a+n)%n;if(d>n/2)d-=n;s.dataset.pos=d;s.setAttribute('aria-hidden',d!==0);if(d!==0)s.firstChild.currentTime=0});[...dots.children].forEach((d,i)=>d.classList.toggle('on',i===a));play()}
+S.forEach((s,i)=>{s.firstChild.addEventListener('ended',()=>{if(i===a)go(a+1)});s.addEventListener('click',()=>{if(!moved&&i!==a)go(i)})});
+document.querySelector('.prev').onclick=()=>go(a-1);document.querySelector('.next').onclick=()=>go(a+1);
+let x=null,y=0,moved=false;
+stage.addEventListener('pointerdown',e=>{x=e.clientX;y=e.clientY;moved=false});
+addEventListener('pointerup',e=>{if(x===null)return;const dx=e.clientX-x;if(Math.abs(dx)>36&&Math.abs(dx)>Math.abs(e.clientY-y)){moved=true;go(a+(dx<0?1:-1))}x=null});
+addEventListener('pointercancel',()=>x=null);
+new IntersectionObserver(es=>{vis=es[0].isIntersecting;play()},{threshold:.15}).observe(stage);
+document.addEventListener('visibilitychange',()=>document.hidden?S.forEach(s=>s.firstChild.pause()):play());
+go(0);
+const dlg=document.querySelector('dialog'),big=dlg.querySelector('img');
+document.querySelectorAll('.ph').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');big.src=i.src;big.alt=i.alt;dlg.showModal()});
+dlg.onclick=e=>{if(e.target!==big)dlg.close()};
+const f=document.querySelector('form');
+f.addEventListener('change',e=>{const c=e.target;if(c.type==='checkbox'&&c.checked)f.querySelectorAll('input[name="'+c.name+'"]').forEach(o=>{if(o!==c)o.checked=false})});
+const send=document.getElementById('send');
+const its=[...f.querySelectorAll('.it')];
+function abrir(it){its.forEach(o=>{const on=o===it;o.classList.toggle('open',on);o.querySelector('.hd').setAttribute('aria-expanded',on);o.querySelector('.bd').inert=!on})}
+its.forEach(it=>it.querySelector('.hd').onclick=()=>abrir(it.classList.contains('open')?null:it));
+f.addEventListener('change',e=>{if(e.target.type==='checkbox'&&e.target.checked){const i=its.indexOf(e.target.closest('.it'));setTimeout(()=>abrir(its[i+1]),180)}});
+function upd(){const d=new FormData(f);let m='Olá, Anny, vim pela sua linkpage e gostaria de agendar um horário.';
+const L=[['Serviço','servico'],['Estilo','estilo'],['Meu nome','nome'],['Meu contato','contato']].map(([l,k])=>[l,(d.get(k)||'').trim()]).filter(p=>p[1]).map(p=>p[0]+': '+p[1]);
+if(L.length)m+='\n\n'+L.join('\n');send.href='https://wa.me/5584999476566?text='+encodeURIComponent(m);
+its.forEach(it=>{const v=[...it.querySelectorAll('input')].filter(i=>i.type==='checkbox'?i.checked:i.value.trim()).map(i=>i.value.trim()),t=it.querySelector('small');t.textContent=v.join(' · ')||'Escolher';t.classList.toggle('ok',v.length>0)})}
+f.addEventListener('input',upd);f.addEventListener('change',upd);f.addEventListener('submit',e=>{e.preventDefault();send.click()});
+f.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('input')){e.preventDefault();send.click()}});upd();
+</script></body></html>
